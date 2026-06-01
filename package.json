@@ -1,6 +1,6 @@
 {
   "name": "next-zod-action",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Type-safe, builder-pattern interface for Next.js Server Actions powered by Zod",
   "keywords": [
     "nextjs",
